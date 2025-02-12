@@ -1,4 +1,4 @@
-# Bum Romance Game Design Document
+# Game Design Document
 
 ### Introduction
 
