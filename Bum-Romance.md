@@ -2,6 +2,8 @@
 
 ### Introduction
 
+---
+
 ### Game’s Structure
 
 ---
@@ -52,14 +54,26 @@ style End fill:#422
 
 ### Narrative
 
+---
+
 ### Audio
+
+---
 
 ### Soundtrack
 
+---
+
 ### Visuals
+
+---
 
 ### Business
 
+---
+
 ### Critical Analysis
+
+---
 
 ### Testing
