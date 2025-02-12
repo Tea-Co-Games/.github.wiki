@@ -4,8 +4,11 @@
 
 ## Game’s Structure
 
+---
+
 ## Gameplay Loop
 
+**Deprecated and needs improvement:**
 ```mermaid
 graph TD
     Start([Start]) --> LM[Loading - Menu]
@@ -39,7 +42,13 @@ style Start fill:#242
 style End fill:#422
 ```
 
+---
+
 ## Mechanics
+
+
+
+---
 
 ## Narrative
 
