@@ -1,12 +1,12 @@
 # Bum Romance Game Design Document
 
-## Introduction
+### Introduction
 
-## Game’s Structure
+### Game’s Structure
 
 ---
 
-## Gameplay Loop
+### Gameplay Loop
 
 **Deprecated and needs improvement:**
 ```mermaid
@@ -44,22 +44,22 @@ style End fill:#422
 
 ---
 
-## Mechanics
+### Mechanics
 
 
 
 ---
 
-## Narrative
+### Narrative
 
-## Audio
+### Audio
 
-## Soundtrack
+### Soundtrack
 
-## Visuals
+### Visuals
 
-## Business
+### Business
 
-## Critical Analysis
+### Critical Analysis
 
-## Testing
+### Testing
