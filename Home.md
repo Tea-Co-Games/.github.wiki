@@ -1,3 +1,3 @@
-Welcome to the .github wiki!
+Welcome to the Teaco wiki!
 
-fklsdfksd
+- [Graph Editor](#https://github.com/Tea-Co-Games/Graph-Editor/blob/main/README.md)
