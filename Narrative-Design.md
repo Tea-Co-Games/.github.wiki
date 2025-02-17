@@ -10,15 +10,26 @@ Romance/Man VS Relationships. Layton’s passion for wooing ladies is what drive
 * STRUCTURE
 
 The game’s narrative will be separated into story arcs, each with its own love interest and antagonist. For now there are 4 arcs in the planning:
-> Veronica arc. 
-> > Antagonist: Ex-Boss Gregorious Stone.
-> > > Synopsis: Layton gets fired from his job and learns ways of the streets from Garret to get revenge on his boss and secure a date with Veronica.
-> Amelia arc. 
-> > Antagonist: Childhood Rival Brad Kim.
-> > > Synopsis: Layton’s in love with the local mechanic, Amelia, and enters a conflict with his rival, Brad, who owns one of the local restaurants.
-> Iris Arc. 
-> > Antagonist: Friendly Rival and Bouncer Jonas Mickus.
-> > > Synopsis: To impress Iris, Layton seeks to gain access to a prestige club guarded by Jonas.
-> Mercedes Arc (Final arc). 
-> > Antagonist: To be Decided (All of the former/Garret Jenkins/Layton himself).
-> > > Synopsis: Layton has to deal with all of the consequences of his mischief from previous arcs with the help of his friend Mercedes.
+
+Veronica arc. 
+
+Antagonist: Ex-Boss Gregorious Stone.
+
+Synopsis: Layton gets fired from his job and learns ways of the streets from Garret to get revenge on his boss and secure a date with Veronica.
+Amelia arc. 
+
+Antagonist: Childhood Rival Brad Kim.
+
+Synopsis: Layton’s in love with the local mechanic, Amelia, and enters a conflict with his rival, Brad, who owns one of the local restaurants.
+
+Iris Arc. 
+
+Antagonist: Friendly Rival and Bouncer Jonas Mickus.
+
+Synopsis: To impress Iris, Layton seeks to gain access to a prestige club guarded by Jonas.
+
+Mercedes Arc (Final arc). 
+
+Antagonist: To be Decided (All of the former/Garret Jenkins/Layton himself).
+
+Synopsis: Layton has to deal with all of the consequences of his mischief from previous arcs with the help of his friend Mercedes.
