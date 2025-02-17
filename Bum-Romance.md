@@ -109,7 +109,6 @@ Antagonist: To be Decided (All of the former/Garret Jenkins/Layton himself).
 
 Synopsis: Layton has to deal with all of the consequences of his mischief from previous arcs with the help of his friend Mercedes.
 
-
 ---
 
 ### Audio
