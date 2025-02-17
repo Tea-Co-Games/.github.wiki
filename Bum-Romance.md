@@ -120,7 +120,6 @@ Synopsis: Layton has to deal with all of the consequences of his mischief from p
 * Natural hair color: light brown (considers dying his hair white to resemble his favorite anime character)
 * Eye color: green with a hint of red (full red when enraged)
 * Inspirations: Gideon Graves (Scott Pilgrim), Kazuma Kiryu (Yakuza/Like A Dragon), Sanji (One Piece), Akihiko (Persona 3)
-  
 * Description: Cares much about appearances when in front of women, when they're not around – still cares, to an extent, but significantly less. Easygoing, charming guy – wants to be, that is. Desperate to find a girlfriend after a past break up from his university days that he doesn't want to talk about. Can be cold and uncaring with people that don't interest him much. Not exceedingly intelligent, however, can be surprisingly resourceful when it comes to moment-moment decisions.
 In terms of clothing, he wants to always look classy and stylish while, at the same time wearing something practical and cheap enough to wear into a street fight.
 A natural sycophant and trickster – prefers to keep his thoughts to himself and pamper with what they would either love or hate to hear. Tends to get overly excited in fights and occasionally can open up to a worthy opponent before knocking them unconscious. Has a no-hitting-women policy he won’t break unless absolutely forced to.
