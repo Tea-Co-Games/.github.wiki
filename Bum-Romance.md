@@ -241,6 +241,19 @@ Trains in martial arts as a hobby and as means blow off steam. Becomes an unstop
 * Inspirations: Jackie (Cyberpunk 2077), Niko Bellic (GTA 4), Charlie Cutter (Uncharted 3)
 * Description: A bulky, straight-to-the-point kind of a person who gets easily irritated by unwanted guests at whatever public event he's been assigned to. Has quite strained, but still somewhat of a friendly relationship with Layton. Although he doesn't enjoy Layton's company, he still can be persuaded into given the right reason. Thematic contrast to Brad, being a friendly kind of rival instead of a bitter one.
 
+***
+* Yurena Blanco
+* Real world nationality equivalent: Spanish
+* Age: 28
+* Occupation: Scammer, femme fatale
+* Natural hair color and length: Blonde, long
+* Eye color: Red
+* Build: Lean and athletic
+* Height: 174 cm
+* Clothing: Mirrors Layton’s style
+* Inspirations: Sylvia (No More Heroes), Trish (Devil May Cry), Yang (RWBY)
+* Description: She’s the twisted reflection of Layton and his kindred spirit. Yurena sees the world of relationships as an arena for her to prove herself. She charms Layton to rob him blind and outsmart him and his own game. She’s not a bad person, per se, but a deeply problematic one with questionable views on morality. She initially plays Layton, seeing him as “too predictable to fall over”, but can genuinely warm up to him throughout the story.
+
 
 ---
 
